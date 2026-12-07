@@ -1,0 +1,16 @@
+node_modules/
+client/dist/
+server/data/*
+!server/data/.gitkeep
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+*.log
+server/backups/
+
+.tools/
+
+/docs/
+/PROJECT-SAMJHO-AUR-PRESENT-KARO.md

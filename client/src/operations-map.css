@@ -1,0 +1,90 @@
+/* Optional map controls for the regional command overview only. */
+.command-map .map-recenter {
+  position: absolute;
+  top: 88px;
+  left: 11px;
+  z-index: 650;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #b9cbdc;
+  border-radius: 6px;
+  background: #fff;
+  color: #245584;
+  box-shadow: 0 2px 6px #1731471a;
+  cursor: pointer;
+}
+.command-map .map-recenter:hover:not(:disabled) {
+  color: #0878f9;
+  border-color: #81b6f7;
+  background: #f0f7ff;
+}
+.command-map .map-recenter:focus-visible {
+  outline: 3px solid #0878f9;
+  outline-offset: 3px;
+}
+.command-map .map-recenter:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.command-map .leaflet-control-zoom {
+  border: 1px solid #c2d2df;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 2px 7px #17314712;
+}
+.command-map .leaflet-control-zoom a {
+  color: #264c70;
+}
+.command-map .leaflet-control-zoom a:hover {
+  color: #0878f9;
+  background: #f0f7ff;
+}
+.command-map .map-marker {
+  background: #087cff;
+  box-shadow:
+    0 0 0 1px #4b94e8,
+    0 0 0 4px #168cff1f,
+    0 2px 5px #17314730;
+}
+.command-map .map-marker-stale {
+  background: #8398ae;
+  box-shadow:
+    0 0 0 1px #6e859a,
+    0 2px 5px #17314720;
+}
+.command-map .map-legend {
+  max-width: calc(100% - 24px);
+  flex-wrap: wrap;
+  gap: 7px 13px;
+  padding: 9px 12px;
+  color: #3f5879;
+  border-radius: 10px;
+  font-size: 9px;
+  background: #ffffffef;
+  backdrop-filter: blur(7px);
+}
+.command-map .map-legend > span {
+  white-space: nowrap;
+}
+.command-map .map-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.command-map .map-legend-recorded {
+  background: #087cff;
+}
+.command-map .map-legend-stale {
+  background: #8398ae;
+}
+@media (max-width: 600px) {
+  .command-map .map-legend {
+    padding: 7px 9px;
+    gap: 6px 10px;
+    font-size: 8px;
+  }
+}
